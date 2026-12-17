@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-010348-AA19-OrdinalPartitionForFiniteGraphsWithoutFourCliques",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "fe27fc0ee92b47056f544296d68d77aa941c035da663043246a5e12ae9cf7103",
+      "source": {
+        "revision": "a7720d6aaad00337d899a0a2f0b9540839da3439",
+        "path": "README.md",
+        "sha256": "867b43178334462a7e6140d173fdd578244e60aabbca4b19b6cbeb24da741649",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Printed p. 224, item 3, “This is open even if G is assumed to be finite,” and the finite-order clause at the end of the paragraph. Problem 597, final sentence of the statement, “What about finite G?”",
+        "prior_credit": "Erdős and Hajnal proved the triangle case. Erdős’s item 3 explicitly asks about finite graphs without a four-clique."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $G$ be a finite simple graph containing no $K_4$. In every red–blue coloring of the unordered pairs of distinct elements of $\\omega_1^2$, must there be a red clique of order type $\\omega_1\\cdot\\omega$ or a blue copy of $G$?\n\nIn partition notation, the question is whether $\\omega_1^2\\to(\\omega_1\\cdot\\omega,G)^2$ holds for every such $G$.",
+          "title": "Ordinal partition for finite graphs with no four-clique (Erdős Problem 597)",
+          "value": "The target isolates the finite graph question and allows every finite graph with no four-clique as the blue target, with the same prescribed red order type."
+        },
+        "zh": {
+          "statement": "设 $G$ 是不含 $K_4$ 的有限简单图。将 $\\omega_1^2$ 中所有由不同元素组成的无序对染成红、蓝两色，是否必有一个序型为 $\\omega_1\\cdot\\omega$ 的红团，或一个 $G$ 的蓝色副本？\n\n用分拆关系记号表述，问题是对每个这样的 $G$，$\\omega_1^2\\to(\\omega_1\\cdot\\omega,G)^2$ 是否成立。",
+          "title": "无四阶团有限图的序数分拆问题（Erdős 第 597 题）",
+          "value": "该目标单独刻画原文的有限图子问，保持指定的红团序型，并允许任意无四阶团的有限图作为蓝色目标。"
+        }
+      }
+    }
+  }
 }
